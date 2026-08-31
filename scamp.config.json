@@ -1,0 +1,22 @@
+{
+  "artboardBackground": "#0f0f0f",
+  "canvasWidth": 1440,
+  "canvasOverflowHidden": false,
+  "breakpoints": [
+    {
+      "id": "desktop",
+      "label": "Desktop",
+      "width": 1440
+    },
+    {
+      "id": "tablet",
+      "label": "Tablet",
+      "width": 768
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile",
+      "width": 390
+    }
+  ]
+}
